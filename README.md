@@ -1,4 +1,4 @@
-### UN SALUDO A LA GRASA Y A MI EX  👋
+### UN SALUDO A LA GRASA 
 <!--
 **YitzhakGS/YitzhakGS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

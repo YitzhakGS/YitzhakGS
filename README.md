@@ -43,17 +43,26 @@ Me gusta transformar ideas en soluciones tecnológicas. Disfruto diseñar, desar
 
 ---
 
-### 📊 GitHub Stats
+<h2 align="center">🐍 Mi actividad en GitHub</h2>
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YitzhakGS&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YitzhakGS\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YitzhakGS&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YitzhakGS\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/YitzhakGS/YitzhakGS/output/github-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/YitzhakGS/YitzhakGS/output/github-snake.svg"
+    />
+    <img
+      alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/YitzhakGS/YitzhakGS/output/github-snake.svg"
+      width="100%"
+    />
+  </picture>
+</p>
 
----
-
-### 🐍 Mi actividad en GitHub
-
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake" />
-\</p>
 
 ---
 
